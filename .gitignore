@@ -1,0 +1,6 @@
+main.wasm
+.spin/
+node_modules/
+target/
+dist/
+.spin-aka/

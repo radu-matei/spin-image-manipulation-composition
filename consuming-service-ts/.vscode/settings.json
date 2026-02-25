@@ -1,0 +1,10 @@
+{
+    "starlingmonkey": {
+        "componentRuntime": {
+            "executable": "spin",
+            "options": [
+                "up",
+            ],
+        }
+    }
+}

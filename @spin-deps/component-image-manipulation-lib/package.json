@@ -1,0 +1,20 @@
+{
+    "name": "@spin-deps/component-image-manipulation-lib",
+    "version": "0.1.0",
+    "description": "Generated Package for @spin-deps/component-image-manipulation-lib",
+    "main": "index.js",
+    "scripts": {
+    },
+    "author": "",
+    "license": "ISC",
+    "config": {
+        "witDependencies": 
+        [
+            {
+            "witPath": "./wit",
+            "package": "root:component",
+            "world": "importized-component-image-manipulation-lib"
+            }
+        ]
+    }
+}

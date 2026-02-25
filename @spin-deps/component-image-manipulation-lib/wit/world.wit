@@ -1,0 +1,21 @@
+package root:component;
+
+world importized-component-image-manipulation-lib {
+  import component:image-manipulation-lib/image-manipulation;
+}
+
+package component:image-manipulation-lib {
+  interface image-manipulation {
+    variant image-error {
+      image-error(string),
+      io-error(string),
+      unknown(string),
+    }
+
+    type image = list<u8>;
+
+    grayscale: func(img: image, quality: u8) -> result<image, image-error>;
+
+    sepia: func(img: image, quality: u8) -> result<image, image-error>;
+  }
+}
